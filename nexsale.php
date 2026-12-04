@@ -6,6 +6,7 @@
  * Version:           1.0.0
  * Requires at least: 6.0
  * Requires PHP:      8.1
+ * Requires Plugins:  woocommerce
  * Author:            Nextgenware
  * Author URI:        https://www.nextgenware.lk
  * License:           GPL-3.0-or-later

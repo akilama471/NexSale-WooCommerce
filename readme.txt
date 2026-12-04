@@ -1,5 +1,5 @@
 === NexSale ===
-Contributors: akilama471
+Contributors: akilama471, nextgenware
 Tags: woocommerce, on sale, product grid, product carousel, discount badge
 Requires at least: 6.0
 Tested up to: 7.1.4
