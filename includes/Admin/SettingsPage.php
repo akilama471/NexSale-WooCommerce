@@ -45,9 +45,8 @@ final class SettingsPage {
 
 		$icon_style   = 'display:inline-flex;align-items:center;vertical-align:middle;';
 		$social_links = array(
-			'ngw_facebook' => '<a href="' . esc_url( 'https://www.facebook.com/nextgenware/' ) . '" target="_blank" rel="noopener noreferrer" title="' . esc_attr__( 'Facebook', 'nexsale' ) . '" aria-label="' . esc_attr__( 'Facebook', 'nexsale' ) . '" style="' . esc_attr( $icon_style ) . '"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.597 1.323-1.326V1.326C24 .597 23.403 0 22.675 0z"/></svg></a>',
-			'ngw_linkedin' => '<a href="' . esc_url( 'https://lk.linkedin.com/company/nextgenware' ) . '" target="_blank" rel="noopener noreferrer" title="' . esc_attr__( 'LinkedIn', 'nexsale' ) . '" aria-label="' . esc_attr__( 'LinkedIn', 'nexsale' ) . '" style="' . esc_attr( $icon_style ) . '"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>',
-			'ngw_website'  => '<a href="' . esc_url( 'https://www.nextgenware.lk/products/wp-plugins' ) . '" target="_blank" rel="noopener noreferrer" title="' . esc_attr__( 'Website', 'nexsale' ) . '" aria-label="' . esc_attr__( 'Website', 'nexsale' ) . '" style="' . esc_attr( $icon_style ) . '"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></a>',
+			'ngw_web'    => '<a href="' . esc_url( 'https://akilama471.github.io' ) . '" target="_blank" rel="noopener noreferrer" title="' . esc_attr__( 'Portfolio / Website', 'nexsale' ) . '" aria-label="' . esc_attr__( 'Portfolio / Website', 'nexsale' ) . '" style="' . esc_attr( $icon_style ) . '"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></a>',
+			'ngw_github' => '<a href="' . esc_url( 'https://github.com/akilama471' ) . '" target="_blank" rel="noopener noreferrer" title="' . esc_attr__( 'GitHub', 'nexsale' ) . '" aria-label="' . esc_attr__( 'GitHub', 'nexsale' ) . '" style="' . esc_attr( $icon_style ) . '"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>',
 		);
 
 		return array_merge( $links, $social_links );
@@ -336,7 +335,7 @@ final class SettingsPage {
 			add_query_arg(
 				array(
 					'page'   => 'nexsale',
-					'tab'    => 'tools',
+					'tab'    => 'performance',
 					'notice' => $notice,
 				),
 				admin_url( 'admin.php' )
@@ -353,9 +352,9 @@ final class SettingsPage {
 		$tabs = array(
 			'general'     => __( 'General', 'nexsale' ),
 			'customize'   => __( 'Customize', 'nexsale' ),
-			'performance' => __( 'Performance', 'nexsale' ),
+			'performance' => __( 'Performance & Tools', 'nexsale' ),
 			'generator'   => __( 'Shortcode Generator', 'nexsale' ),
-			'tools'       => __( 'Tools', 'nexsale' ),
+			'about'       => __( 'About / Developer', 'nexsale' ),
 		);
 
 		$active_tab = sanitize_key( (string) ( $_GET['tab'] ?? 'general' ) );
@@ -393,9 +392,15 @@ final class SettingsPage {
 								'customize'   => self::render_customize_tab( $s ),
 								'performance' => self::render_performance_tab( $s ),
 							};
-							submit_button();
+							if ( 'customize' !== $tab_slug ) {
+								echo '<p class="submit"><button type="submit" class="button button-primary">' . esc_html__( 'Save Changes', 'nexsale' ) . '</button></p>';
+							}
 							?>
 						</form>
+						<?php if ( 'performance' === $tab_slug ) : ?>
+							<hr style="margin:24px 0;" />
+							<?php self::render_tools_tab( $s ); ?>
+						<?php endif; ?>
 					</div>
 				<?php endforeach; ?>
 
@@ -403,8 +408,8 @@ final class SettingsPage {
 					<?php self::render_generator_tab(); ?>
 				</div>
 
-				<div class="nexsale-tab-panel" data-tab="tools" <?php echo 'tools' === $active_tab ? '' : 'hidden'; ?>>
-					<?php self::render_tools_tab( $s ); ?>
+				<div class="nexsale-tab-panel" data-tab="about" <?php echo 'about' === $active_tab ? '' : 'hidden'; ?>>
+					<?php self::render_about_tab(); ?>
 				</div>
 			</div>
 		</div>
@@ -472,14 +477,20 @@ final class SettingsPage {
 		?>
 		<div class="nexsale-customize-grid">
 			<div class="nexsale-customize-controls">
-				<h3><?php esc_html_e( 'Product Card Elements', 'nexsale' ); ?></h3>
-				<?php self::render_card_tab( $s ); ?>
-				<hr />
-				<h3><?php esc_html_e( 'Sale Badge', 'nexsale' ); ?></h3>
-				<?php self::render_badge_tab( $s ); ?>
-				<hr />
-				<h3><?php esc_html_e( 'Layout & Colors', 'nexsale' ); ?></h3>
-				<?php self::render_layout_tab( $s ); ?>
+				<div class="ns-subtabs" role="tablist">
+					<button type="button" class="ns-subtab-btn is-active" data-subtab="elements"><?php esc_html_e( '1. Product Card Elements', 'nexsale' ); ?></button>
+					<button type="button" class="ns-subtab-btn" data-subtab="badge"><?php esc_html_e( '2. Sale Badge', 'nexsale' ); ?></button>
+					<button type="button" class="ns-subtab-btn" data-subtab="layout"><?php esc_html_e( '3. Layout & Colors', 'nexsale' ); ?></button>
+				</div>
+				<div class="ns-subtab-panel ns-prop-group" data-subtab="elements">
+					<?php self::render_card_tab( $s ); ?>
+				</div>
+				<div class="ns-subtab-panel ns-prop-group" data-subtab="badge" hidden>
+					<?php self::render_badge_tab( $s ); ?>
+				</div>
+				<div class="ns-subtab-panel ns-prop-group" data-subtab="layout" hidden>
+					<?php self::render_layout_tab( $s ); ?>
+				</div>
 			</div>
 			<div class="nexsale-customize-preview">
 				<div class="nexsale-preview-box">
@@ -692,130 +703,181 @@ final class SettingsPage {
 	}
 
 	private static function render_generator_tab(): void {
-		$cats = get_terms( array( 'taxonomy' => 'product_cat', 'hide_empty' => false ) );
+		$cats    = get_terms( array( 'taxonomy' => 'product_cat', 'hide_empty' => false ) );
+		$presets = Options::get_presets();
 		?>
-		<div id="ns-editing-banner" class="ns-editing-banner" style="display:none;">
-			<span><?php esc_html_e( 'Editing Preset:', 'nexsale' ); ?> <strong id="ns-editing-name"></strong></span>
-			<span id="ns-unsaved-badge" class="ns-unsaved-badge" style="display:none;"><?php esc_html_e( 'Unsaved changes', 'nexsale' ); ?></span>
-			<button type="button" class="button button-small" id="ns-gen-cancel-edit"><?php esc_html_e( 'New Preset', 'nexsale' ); ?></button>
+		<div class="ns-gen-header">
+			<div>
+				<h2 style="margin:0;"><?php esc_html_e( 'Shortcode Presets & Generator', 'nexsale' ); ?></h2>
+				<p class="description" style="margin:4px 0 0;"><?php esc_html_e( 'Create reusable [nexsale id="..."] presets. Update anytime without re-opening Elementor.', 'nexsale' ); ?></p>
+			</div>
+			<button type="button" class="button button-primary ns-icon-btn" id="ns-open-add-preset">
+				<span class="dashicons dashicons-plus-alt2"></span> <?php esc_html_e( 'Add Preset', 'nexsale' ); ?>
+			</button>
 		</div>
-		<div class="nexsale-generator">
-			<div class="nexsale-gen-left">
-				<div class="nexsale-gen-form">
-				<table class="form-table">
-					<tr>
-						<th><?php esc_html_e( 'Title', 'nexsale' ); ?></th>
-						<td><input type="text" id="ns-gen-title" placeholder="Special Offers" class="regular-text" /></td>
-					</tr>
-					<tr>
-						<th><?php esc_html_e( 'Layout', 'nexsale' ); ?></th>
-						<td>
-							<select id="ns-gen-layout">
-								<option value="grid">Grid</option>
-								<option value="carousel">Carousel</option>
-								<option value="list">List</option>
-							</select>
-						</td>
-					</tr>
-					<tr>
-						<th><?php esc_html_e( 'Columns / Limit', 'nexsale' ); ?></th>
-						<td>
-							Columns: <input type="number" id="ns-gen-columns" value="4" min="1" max="6" style="width:70px;" />
-							Limit: <input type="number" id="ns-gen-limit" value="8" min="1" max="100" style="width:70px;" />
-						</td>
-					</tr>
-					<tr>
-						<th><?php esc_html_e( 'Categories', 'nexsale' ); ?></th>
-						<td>
-							<div style="margin-bottom:6px;">
-								<select id="ns-gen-cat-mode">
-									<option value="include"><?php esc_html_e( 'Include Categories', 'nexsale' ); ?></option>
-									<option value="exclude"><?php esc_html_e( 'Exclude Categories', 'nexsale' ); ?></option>
-								</select>
-							</div>
-							<select id="ns-gen-category" multiple size="5" style="min-width:260px;">
-								<?php
-								if ( ! is_wp_error( $cats ) ) {
-									foreach ( $cats as $cat ) {
-										printf( '<option value="%s">%s</option>', esc_attr( $cat->slug ), esc_html( $cat->name ) );
-									}
-								}
-								?>
-							</select>
-							<p class="description"><?php esc_html_e( 'Hold Ctrl (Windows) or Cmd (Mac) to select multiple categories.', 'nexsale' ); ?></p>
-						</td>
-					</tr>
-					<tr>
-						<th><?php esc_html_e( 'Minimum Discount (%)', 'nexsale' ); ?></th>
-						<td><input type="number" id="ns-gen-min-discount" value="0" min="0" max="99" style="width:80px;" /></td>
-					</tr>
-					<tr>
-						<th><?php esc_html_e( 'Order By', 'nexsale' ); ?></th>
-						<td>
-							<select id="ns-gen-orderby">
-								<option value="date">Date</option>
-								<option value="discount">Discount %</option>
-								<option value="price">Price</option>
-								<option value="popularity">Popularity</option>
-								<option value="rating">Rating</option>
-							</select>
-							<select id="ns-gen-order">
-								<option value="DESC">DESC</option>
-								<option value="ASC">ASC</option>
-							</select>
-						</td>
-					</tr>
-					<tr>
-						<th><?php esc_html_e( 'Elements', 'nexsale' ); ?></th>
-						<td>
-							<label><input type="checkbox" id="ns-gen-rating" checked /> Rating</label> &nbsp;
-							<label><input type="checkbox" id="ns-gen-badge" checked /> Badge</label> &nbsp;
-							<label><input type="checkbox" id="ns-gen-button" checked /> Add to Cart</label> &nbsp;
-							<label><input type="checkbox" id="ns-gen-pagination" /> Pagination</label>
-						</td>
-					</tr>
-					<tr>
-						<th><?php esc_html_e( 'Custom Badge Text', 'nexsale' ); ?></th>
-						<td><input type="text" id="ns-gen-badge-text" placeholder="SAVE {discount}%" class="regular-text" /></td>
-					</tr>
-				</table>
-			</div>
-			<div class="nexsale-gen-output">
-				<h3><?php esc_html_e( 'Generated Shortcode', 'nexsale' ); ?></h3>
-				<code id="ns-gen-code">[nexsale limit="8" columns="4"]</code>
-				<p><button type="button" class="button button-primary" id="ns-gen-copy"><?php esc_html_e( 'Copy Shortcode', 'nexsale' ); ?></button></p>
-			</div>
-			</div><!-- .nexsale-gen-left -->
 
-			<div class="nexsale-gen-presets">
-				<h3><?php esc_html_e( 'Save as Reusable Preset', 'nexsale' ); ?></h3>
-				<p class="description"><?php esc_html_e( 'Use [nexsale id="your-id"] once in Elementor, then update it anytime from here without re-opening Elementor.', 'nexsale' ); ?></p>
-				<div style="display:flex;gap:8px;align-items:center;margin-top:10px;">
-					<input type="text" id="ns-gen-preset-id" placeholder="home-deals" class="regular-text" style="max-width:220px;" />
-					<button type="button" class="button button-secondary" id="ns-gen-save-preset"><?php esc_html_e( 'Add Preset', 'nexsale' ); ?></button>
+		<div id="ns-presets-list" class="ns-presets-cards">
+			<?php if ( empty( $presets ) ) : ?>
+				<div class="ns-empty-presets">
+					<p><?php esc_html_e( 'No presets saved yet. Click "+ Add Preset" to create your first reusable shortcode.', 'nexsale' ); ?></p>
 				</div>
-
-				<div id="ns-presets-list" style="margin-top:16px;">
+			<?php else : ?>
+				<?php foreach ( $presets as $pid => $patts ) : ?>
 					<?php
-					$presets = Options::get_presets();
-					if ( ! empty( $presets ) ) :
-						?>
-						<h4><?php esc_html_e( 'Saved Presets', 'nexsale' ); ?></h4>
-						<table class="widefat striped">
-							<tbody>
-								<?php foreach ( $presets as $pid => $patts ) : ?>
-									<tr data-preset-id="<?php echo esc_attr( $pid ); ?>">
-										<td><code>[nexsale id="<?php echo esc_html( $pid ); ?>"]</code></td>
-										<td style="text-align:right;white-space:nowrap;">
-											<button type="button" class="button button-small ns-preset-copy" data-shortcode='[nexsale id="<?php echo esc_attr( $pid ); ?>"]'><?php esc_html_e( 'Copy', 'nexsale' ); ?></button>
-											<button type="button" class="button button-small ns-preset-load" data-atts="<?php echo esc_attr( wp_json_encode( $patts ) ?: '{}' ); ?>" data-id="<?php echo esc_attr( $pid ); ?>"><?php esc_html_e( 'Edit', 'nexsale' ); ?></button>
-											<button type="button" class="button button-small ns-preset-delete" data-id="<?php echo esc_attr( $pid ); ?>"><?php esc_html_e( 'Delete', 'nexsale' ); ?></button>
-										</td>
-									</tr>
-								<?php endforeach; ?>
-							</tbody>
-						</table>
-					<?php endif; ?>
+					$layout_label = ucfirst( (string) ( $patts['layout'] ?? 'grid' ) );
+					$limit_val    = (string) ( $patts['limit'] ?? '8' );
+					$cols_val     = (string) ( $patts['columns'] ?? '4' );
+					?>
+					<div class="ns-preset-card" data-preset-id="<?php echo esc_attr( $pid ); ?>" data-atts="<?php echo esc_attr( wp_json_encode( $patts ) ?: '{}' ); ?>">
+						<div class="ns-preset-card-header">
+							<div class="ns-preset-card-title">
+								<strong><?php echo esc_html( $pid ); ?></strong>
+								<code class="ns-preset-code">[nexsale id="<?php echo esc_html( $pid ); ?>"]</code>
+								<span class="ns-preset-meta"><?php echo esc_html( sprintf( '%s • %s cols • %s items', $layout_label, $cols_val, $limit_val ) ); ?></span>
+							</div>
+							<div class="ns-preset-card-actions">
+								<button type="button" class="button button-small ns-icon-btn ns-preset-copy" data-shortcode='[nexsale id="<?php echo esc_attr( $pid ); ?>"]'>
+									<span class="dashicons dashicons-admin-page"></span> <?php esc_html_e( 'Copy', 'nexsale' ); ?>
+								</button>
+								<button type="button" class="button button-small ns-icon-btn ns-preset-edit-toggle">
+									<span class="dashicons dashicons-edit"></span> <?php esc_html_e( 'Edit', 'nexsale' ); ?>
+								</button>
+								<button type="button" class="button button-small ns-icon-btn ns-btn-danger ns-preset-delete" data-id="<?php echo esc_attr( $pid ); ?>">
+									<span class="dashicons dashicons-trash"></span> <?php esc_html_e( 'Delete', 'nexsale' ); ?>
+								</button>
+							</div>
+						</div>
+						<div class="ns-preset-card-body" hidden>
+							<div class="ns-inline-editor-mount"></div>
+						</div>
+					</div>
+				<?php endforeach; ?>
+			<?php endif; ?>
+		</div>
+
+		<!-- Modal Popup for Adding New Preset -->
+		<div id="ns-preset-modal" class="ns-modal-backdrop" hidden>
+			<div class="ns-modal" role="dialog" aria-modal="true" aria-labelledby="ns-modal-title">
+				<div class="ns-modal-header">
+					<h2 id="ns-modal-title" style="margin:0;"><?php esc_html_e( 'Create New Shortcode Preset', 'nexsale' ); ?></h2>
+					<button type="button" class="ns-modal-close" id="ns-modal-close" aria-label="<?php esc_attr_e( 'Close', 'nexsale' ); ?>">&times;</button>
+				</div>
+				<div class="ns-modal-body">
+					<div id="ns-property-editor-template">
+						<div class="ns-prop-group">
+							<h4><?php esc_html_e( '1. Preset Identity', 'nexsale' ); ?></h4>
+							<div class="ns-prop-row">
+								<label for="ns-gen-preset-id"><?php esc_html_e( 'Preset ID Name', 'nexsale' ); ?></label>
+								<input type="text" id="ns-gen-preset-id" placeholder="home-deals" class="regular-text" />
+							</div>
+						</div>
+
+						<div class="ns-prop-group">
+							<h4><?php esc_html_e( '2. Layout & Display', 'nexsale' ); ?></h4>
+							<div class="ns-prop-grid">
+								<div class="ns-prop-row">
+									<label for="ns-gen-title"><?php esc_html_e( 'Section Title', 'nexsale' ); ?></label>
+									<input type="text" id="ns-gen-title" placeholder="Special Offers" />
+								</div>
+								<div class="ns-prop-row">
+									<label for="ns-gen-layout"><?php esc_html_e( 'Layout', 'nexsale' ); ?></label>
+									<select id="ns-gen-layout">
+										<option value="grid">Grid</option>
+										<option value="carousel">Carousel</option>
+										<option value="list">List</option>
+									</select>
+								</div>
+								<div class="ns-prop-row">
+									<label for="ns-gen-columns"><?php esc_html_e( 'Columns', 'nexsale' ); ?></label>
+									<input type="number" id="ns-gen-columns" value="4" min="1" max="6" />
+								</div>
+								<div class="ns-prop-row">
+									<label for="ns-gen-limit"><?php esc_html_e( 'Limit', 'nexsale' ); ?></label>
+									<input type="number" id="ns-gen-limit" value="8" min="1" max="100" />
+								</div>
+							</div>
+						</div>
+
+						<div class="ns-prop-group">
+							<h4><?php esc_html_e( '3. Filtering & Sorting', 'nexsale' ); ?></h4>
+							<div class="ns-prop-grid">
+								<div class="ns-prop-row">
+									<label for="ns-gen-cat-mode"><?php esc_html_e( 'Category Mode', 'nexsale' ); ?></label>
+									<select id="ns-gen-cat-mode">
+										<option value="include"><?php esc_html_e( 'Include Categories', 'nexsale' ); ?></option>
+										<option value="exclude"><?php esc_html_e( 'Exclude Categories', 'nexsale' ); ?></option>
+									</select>
+								</div>
+								<div class="ns-prop-row">
+									<label for="ns-gen-min-discount"><?php esc_html_e( 'Min Discount (%)', 'nexsale' ); ?></label>
+									<input type="number" id="ns-gen-min-discount" value="0" min="0" max="99" />
+								</div>
+								<div class="ns-prop-row">
+									<label for="ns-gen-orderby"><?php esc_html_e( 'Order By', 'nexsale' ); ?></label>
+									<select id="ns-gen-orderby">
+										<option value="date">Date</option>
+										<option value="discount">Discount %</option>
+										<option value="price">Price</option>
+										<option value="popularity">Popularity</option>
+										<option value="rating">Rating</option>
+									</select>
+								</div>
+								<div class="ns-prop-row">
+									<label for="ns-gen-order"><?php esc_html_e( 'Order', 'nexsale' ); ?></label>
+									<select id="ns-gen-order">
+										<option value="DESC">DESC</option>
+										<option value="ASC">ASC</option>
+									</select>
+								</div>
+							</div>
+							<div class="ns-prop-row" style="margin-top:8px;">
+								<label for="ns-gen-cat-search"><?php esc_html_e( 'Select Categories', 'nexsale' ); ?></label>
+								<input type="text" id="ns-gen-cat-search" placeholder="<?php esc_attr_e( 'Search categories...', 'nexsale' ); ?>" style="margin-bottom:6px;" />
+								<div id="ns-gen-category" class="ns-cat-checklist">
+									<?php
+									if ( ! is_wp_error( $cats ) && ! empty( $cats ) ) {
+										foreach ( $cats as $cat ) {
+											printf(
+												'<label class="ns-cat-item"><input type="checkbox" value="%s" /> <span>%s</span></label>',
+												esc_attr( $cat->slug ),
+												esc_html( $cat->name )
+											);
+										}
+									} else {
+										echo '<span class="description">' . esc_html__( 'No categories found.', 'nexsale' ) . '</span>';
+									}
+									?>
+								</div>
+							</div>
+						</div>
+
+						<div class="ns-prop-group">
+							<h4><?php esc_html_e( '4. Elements & Badge', 'nexsale' ); ?></h4>
+							<div class="ns-prop-checks">
+								<label><input type="checkbox" id="ns-gen-rating" checked /> <?php esc_html_e( 'Rating', 'nexsale' ); ?></label>
+								<label><input type="checkbox" id="ns-gen-badge" checked /> <?php esc_html_e( 'Sale Badge', 'nexsale' ); ?></label>
+								<label><input type="checkbox" id="ns-gen-button" checked /> <?php esc_html_e( 'Add to Cart', 'nexsale' ); ?></label>
+								<label><input type="checkbox" id="ns-gen-pagination" /> <?php esc_html_e( 'Pagination', 'nexsale' ); ?></label>
+							</div>
+							<div class="ns-prop-row" style="margin-top:8px;">
+								<label for="ns-gen-badge-text"><?php esc_html_e( 'Custom Badge Text', 'nexsale' ); ?></label>
+								<input type="text" id="ns-gen-badge-text" placeholder="SAVE {discount}%" />
+							</div>
+						</div>
+
+						<div class="ns-prop-preview">
+							<code id="ns-gen-code">[nexsale limit="8" columns="4"]</code>
+							<button type="button" class="button button-small ns-icon-btn" id="ns-gen-copy">
+								<span class="dashicons dashicons-admin-page"></span> <?php esc_html_e( 'Copy', 'nexsale' ); ?>
+							</button>
+						</div>
+					</div>
+				</div>
+				<div class="ns-modal-footer">
+					<button type="button" class="button" id="ns-modal-cancel"><?php esc_html_e( 'Cancel', 'nexsale' ); ?></button>
+					<button type="button" class="button button-primary ns-icon-btn" id="ns-gen-save-preset">
+						<span class="dashicons dashicons-saved"></span> <?php esc_html_e( 'Save Preset', 'nexsale' ); ?>
+					</button>
 				</div>
 			</div>
 		</div>
@@ -853,6 +915,31 @@ final class SettingsPage {
 				<textarea name="import_json" rows="4" class="large-text code" placeholder="<?php esc_attr_e( 'Paste exported JSON here to import...', 'nexsale' ); ?>"></textarea>
 				<p><button type="submit" name="tool_action" value="import_settings" class="button button-primary"><?php esc_html_e( 'Import Settings', 'nexsale' ); ?></button></p>
 			</form>
+		</div>
+		<?php
+	}
+
+	private static function render_about_tab(): void {
+		?>
+		<div class="nexsale-about" style="max-width:720px;">
+			<h2><?php echo esc_html( sprintf( 'NexSale v%s', NEXSALE_VERSION ) ); ?></h2>
+			<p class="description"><?php esc_html_e( 'Free & Open-Source WooCommerce On-Sale Products Showcase Plugin.', 'nexsale' ); ?></p>
+
+			<table class="widefat striped" style="margin:16px 0;">
+				<tbody>
+					<tr><th><?php esc_html_e( 'Plugin Name', 'nexsale' ); ?></th><td>NexSale</td></tr>
+					<tr><th><?php esc_html_e( 'Version', 'nexsale' ); ?></th><td><?php echo esc_html( NEXSALE_VERSION ); ?></td></tr>
+					<tr><th><?php esc_html_e( 'Developer', 'nexsale' ); ?></th><td>H.G Akila Madhushanka</td></tr>
+					<tr><th><?php esc_html_e( 'Portfolio', 'nexsale' ); ?></th><td><a href="https://akilama471.github.io" target="_blank" rel="noopener noreferrer">akilama471.github.io</a></td></tr>
+					<tr><th><?php esc_html_e( 'GitHub', 'nexsale' ); ?></th><td><a href="https://github.com/akilama471" target="_blank" rel="noopener noreferrer">https://github.com/akilama471</a></td></tr>
+					<tr><th><?php esc_html_e( 'Email', 'nexsale' ); ?></th><td><a href="mailto:developer.akila5@gmail.com">developer.akila5@gmail.com</a></td></tr>
+					<tr><th><?php esc_html_e( 'Organization', 'nexsale' ); ?></th><td>Nextgenware</td></tr>
+					<tr><th><?php esc_html_e( 'License', 'nexsale' ); ?></th><td>GNU GPLv3</td></tr>
+				</tbody>
+			</table>
+
+			<h3><?php esc_html_e( 'Why This Plugin Was Created', 'nexsale' ); ?></h3>
+			<p><?php esc_html_e( 'I wanted to create a 100% free and open-source plugin that gives anyone the features of premium/pro WooCommerce plugins—without paywalls, bloat, or performance compromises.', 'nexsale' ); ?></p>
 		</div>
 		<?php
 	}

@@ -4,15 +4,22 @@ Tags: woocommerce, on sale, product grid, product carousel, discount badge
 Requires at least: 6.0
 Tested up to: 7.1.4
 Requires PHP: 8.1
-Stable tag: 1.0.3
+Stable tag: 1.1.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-High-performance, customizable WooCommerce on-sale products showcase with grids, infinite carousels, accurate variable discounts, and reusable presets.
+Free & Open-Source WooCommerce on-sale products showcase plugin with pro-level features, grids, infinite carousels, and reusable presets.
 
 == Description ==
 
-NexSale dynamically displays WooCommerce on-sale products using responsive grids, infinite auto-scrolling carousels, and list layouts without slowing down your store.
+**Purpose:** NexSale was created to provide a 100% free and open-source alternative to paid/pro WooCommerce product showcase plugins—delivering premium features without paywalls, bloat, or performance compromises.
+
+= Author & Developer =
+* **Author:** H.G Akila Madhushanka
+* **Portfolio:** https://akilama471.github.io
+* **GitHub:** https://github.com/akilama471
+* **Email:** developer.akila5@gmail.com
+* **Organization:** Nextgenware
 
 = Key Features =
 * **Accurate Variable Product Discounts:** Calculates real discount percentages from actual variation prices.

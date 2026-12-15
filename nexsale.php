@@ -1,14 +1,14 @@
 <?php
 /**
  * Plugin Name:       NexSale
- * Plugin URI:        https://www.nextgenware.lk
+ * Plugin URI:        https://github.com/akilama471/NexSale-WooCommerce
  * Description:       High-performance, customizable WooCommerce on-sale products showcase with grid, carousel, and list layouts, smart variable discount calculation, and shortcode generator.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 6.0
  * Requires PHP:      8.1
  * Requires Plugins:  woocommerce
- * Author:            Nextgenware
- * Author URI:        https://www.nextgenware.lk
+ * Author:            H.G Akila Madhushanka
+ * Author URI:        https://github.com/akilama471
  * License:           GPL-3.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain:       nexsale
@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NEXSALE_VERSION', '1.0.3' );
+define( 'NEXSALE_VERSION', '1.1.0' );
 define( 'NEXSALE_FILE', __FILE__ );
 define( 'NEXSALE_PATH', plugin_dir_path( __FILE__ ) );
 define( 'NEXSALE_URL', plugin_dir_url( __FILE__ ) );
