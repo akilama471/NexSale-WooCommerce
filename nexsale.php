@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       NexSale
+ * Plugin Name:       Nextgenware Advance Sales
  * Plugin URI:        https://github.com/akilama471/NexSale-WooCommerce
  * Description:       High-performance, customizable WooCommerce on-sale products showcase with grid, carousel, and list layouts, smart variable discount calculation, and shortcode generator.
  * Version:           1.1.0

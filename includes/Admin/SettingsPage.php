@@ -27,6 +27,90 @@ final class SettingsPage {
 		add_action( 'wp_ajax_nexsale_save_preset', array( self::class, 'ajax_save_preset' ) );
 		add_action( 'wp_ajax_nexsale_delete_preset', array( self::class, 'ajax_delete_preset' ) );
 		add_filter( 'plugin_action_links_' . NEXSALE_BASENAME, array( self::class, 'add_plugin_action_links' ) );
+
+		if ( ! defined( 'NEXTGENWARE_PLUGINS_TAB_REGISTERED' ) ) {
+			define( 'NEXTGENWARE_PLUGINS_TAB_REGISTERED', true );
+			add_filter( 'views_plugins', array( self::class, 'add_nextgenware_plugins_tab' ) );
+			add_action( 'pre_current_active_plugins', array( self::class, 'filter_nextgenware_plugins_list' ) );
+		}
+	}
+
+	/**
+	 * Add "Nextgenware" custom tab to the Plugins screen using views_plugins.
+	 *
+	 * @param array<string, string> $views Existing plugin list views.
+	 * @return array<string, string>
+	 */
+	public static function add_nextgenware_plugins_tab( array $views ): array {
+		if ( isset( $views['nextgenware'] ) ) {
+			return $views;
+		}
+
+		$all_plugins = function_exists( 'get_plugins' ) ? get_plugins() : array();
+		$count       = 0;
+
+		foreach ( $all_plugins as $plugin_file => $plugin_data ) {
+			if ( self::is_nextgenware_plugin( $plugin_file, $plugin_data ) ) {
+				++$count;
+			}
+		}
+
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		$current = isset( $_GET['plugin_status'] ) && 'nextgenware' === sanitize_key( wp_unslash( $_GET['plugin_status'] ) );
+		$class   = $current ? ' class="current" aria-current="page"' : '';
+		$url     = admin_url( 'plugins.php?plugin_status=nextgenware' );
+
+		$views['nextgenware'] = sprintf(
+			'<a href="%s"%s>%s <span class="count">(%d)</span></a>',
+			esc_url( $url ),
+			$class,
+			esc_html__( 'Nextgenware', 'nexsale' ),
+			$count
+		);
+
+		return $views;
+	}
+
+	/**
+	 * Filter the Plugins list table when the "Nextgenware" tab is active.
+	 */
+	public static function filter_nextgenware_plugins_list(): void {
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		if ( ! isset( $_GET['plugin_status'] ) || 'nextgenware' !== sanitize_key( wp_unslash( $_GET['plugin_status'] ) ) ) {
+			return;
+		}
+
+		global $wp_list_table;
+		if ( ! is_object( $wp_list_table ) || empty( $wp_list_table->items ) || ! is_array( $wp_list_table->items ) ) {
+			return;
+		}
+
+		$wp_list_table->items = array_filter(
+			$wp_list_table->items,
+			static fn( array $plugin_data, string $plugin_file ): bool => self::is_nextgenware_plugin( $plugin_file, $plugin_data ),
+			ARRAY_FILTER_USE_BOTH
+		);
+	}
+
+	/**
+	 * Check whether a plugin belongs to Nextgenware / Akila Madhushanka.
+	 *
+	 * @param string               $plugin_file Plugin basename.
+	 * @param array<string, mixed> $plugin_data Plugin header data.
+	 * @return bool
+	 */
+	private static function is_nextgenware_plugin( string $plugin_file, array $plugin_data ): bool {
+		if ( NEXSALE_BASENAME === $plugin_file ) {
+			return true;
+		}
+
+		$haystack = strtolower(
+			(string) ( $plugin_data['Author'] ?? '' ) . ' ' .
+			(string) ( $plugin_data['AuthorURI'] ?? '' ) . ' ' .
+			(string) ( $plugin_data['PluginURI'] ?? '' )
+		);
+
+		return str_contains( $haystack, 'nextgenware' ) || str_contains( $haystack, 'akilama471' );
 	}
 
 	/**
@@ -72,8 +156,8 @@ final class SettingsPage {
 
 		add_submenu_page(
 			$parent_slug,
-			__( 'NexSale', 'nexsale' ),
-			__( 'NexSale', 'nexsale' ),
+			__( 'Advance Sales', 'nexsale' ),
+			__( 'Advance Sales', 'nexsale' ),
 			'manage_options',
 			'nexsale',
 			array( self::class, 'render_page' )
@@ -354,7 +438,7 @@ final class SettingsPage {
 			'customize'   => __( 'Customize', 'nexsale' ),
 			'performance' => __( 'Performance & Tools', 'nexsale' ),
 			'generator'   => __( 'Shortcode Generator', 'nexsale' ),
-			'about'       => __( 'About / Developer', 'nexsale' ),
+			'about'       => __( 'About', 'nexsale' ),
 		);
 
 		$active_tab = sanitize_key( (string) ( $_GET['tab'] ?? 'general' ) );
@@ -934,6 +1018,7 @@ final class SettingsPage {
 					<tr><th><?php esc_html_e( 'GitHub', 'nexsale' ); ?></th><td><a href="https://github.com/akilama471" target="_blank" rel="noopener noreferrer">https://github.com/akilama471</a></td></tr>
 					<tr><th><?php esc_html_e( 'Email', 'nexsale' ); ?></th><td><a href="mailto:developer.akila5@gmail.com">developer.akila5@gmail.com</a></td></tr>
 					<tr><th><?php esc_html_e( 'Organization', 'nexsale' ); ?></th><td>Nextgenware</td></tr>
+					<tr><th><?php esc_html_e( 'Organization Website', 'nexsale' ); ?></th><td><a href="https://nextgenware.lk" target="_blank" rel="noopener noreferrer">https://nextgenware.lk</a></td></tr>
 					<tr><th><?php esc_html_e( 'License', 'nexsale' ); ?></th><td>GNU GPLv3</td></tr>
 				</tbody>
 			</table>
